@@ -1,0 +1,24 @@
+<?php
+$servername = "localhost";
+$username = "root";
+$password = "";
+$database = "my_hospital";
+
+$conn = new mysqli($servername, $username, $password, $database);
+
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
+
+$id = $_GET['id'];
+
+$sql = "DELETE FROM lab_reports WHERE report_id = $id";
+
+if($conn->query($sql)== TRUE){
+    header("Location: view-lab-reports.php?");
+}else{
+    echo "Error deleting record";
+}
+
+$conn->close();
+?>
