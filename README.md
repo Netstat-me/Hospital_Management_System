@@ -163,24 +163,41 @@ hospital-management-system/
 
 ### Admin Features
 
-* Admin Login
-* Admin Dashboard
-* Patient Admission Form
+**Admin Login**
+
+![Admin Login](Screenshots/admin_login.png)
+
+**Admin Dashboard**
+
+![Admin Dashboard](Screenshots/admin_dashboard.png)
+
+**Patient Admission Form**
+
+![Admit Patient Form](Screenshots/admit_pation_form.png)
 
 ### Patient Features
 
-* Patient Signup
-* Patient Login
-* Patient Portal
+**Patient Signup**
+
+![Patient Signup](Screenshots/patient_signup.png)
+
+**Patient Login**
+
+![Patient Login](Screenshots/patient_login.png)
+
+**Patient Portal**
+
+![Patient Portal](Screenshots/patient_portal.png)
 
 ### Security Features
 
-* Password Hashing
-* Separate User Sessions
+**Password Hashing**
 
-### Database
+![Password Hashing](Screenshots/pasword_hashing.png)
 
-* Database Structure Screenshot
+**Separate User Sessions**
+
+![Separate User Sessions](Screenshots/seperate_user_sesions.png)
 
 ---
 
